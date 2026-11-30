@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-11-29T19:50:01.223449",
+  "last_updated": "2026-11-30T05:43:49.955900",
   "source": "Kambi CDN (Filtresiz Tam Veri)",
   "matches": [
+    {
+      "league": "Futbol > Turkey > U19 Ligi",
+      "home": "Göztepe U19",
+      "away": "Trabzonspor U19",
+      "time": "15:00",
+      "date": "30.11.2026",
+      "odds": "MS1: 2.48 | X: 3.35 | MS2: 2.33"
+    },
     {
       "league": "Futbol > Turkey > 1. Lig",
       "home": "Göztepe",
@@ -16,7 +24,7 @@
       "away": "Galatasaray",
       "time": "21:00",
       "date": "30.11.2026",
-      "odds": "MS1: 2.02 | X: 3.65 | MS2: 3.10"
+      "odds": "MS1: 2.02 | X: 3.80 | MS2: 2.95"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",

@@ -1,38 +1,38 @@
 {
-  "last_updated": "2026-11-30T05:43:49.955900",
+  "last_updated": "2026-12-01T00:49:48.551587",
   "source": "Kambi CDN (Filtresiz Tam Veri)",
   "matches": [
-    {
-      "league": "Futbol > Turkey > U19 Ligi",
-      "home": "Göztepe U19",
-      "away": "Trabzonspor U19",
-      "time": "15:00",
-      "date": "30.11.2026",
-      "odds": "MS1: 2.48 | X: 3.35 | MS2: 2.33"
-    },
-    {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Göztepe",
-      "away": "Trabzonspor",
-      "time": "19:00",
-      "date": "30.11.2026",
-      "odds": "MS1: 3.40 | X: 3.75 | MS2: 2.00"
-    },
-    {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Beşiktaş",
-      "away": "Galatasaray",
-      "time": "21:00",
-      "date": "30.11.2026",
-      "odds": "MS1: 2.02 | X: 3.80 | MS2: 2.95"
-    },
     {
       "league": "Futbol > Turkey > 1. Lig",
       "home": "Galatasaray",
       "away": "Çaykur Rizespor",
       "time": "20:00",
       "date": "04.12.2026",
-      "odds": "MS1: 1.20 | X: 6.50 | MS2: 10.50"
+      "odds": "MS1: 1.30 | X: 5.75 | MS2: 8.00"
+    },
+    {
+      "league": "Futbol > Turkey > 2. Lig",
+      "home": "68 Yeni Aksaray",
+      "away": "Sanliurfaspor",
+      "time": "13:00",
+      "date": "05.12.2026",
+      "odds": "MS1: 3.45 | X: 3.30 | MS2: 1.88"
+    },
+    {
+      "league": "Futbol > Turkey > 2. Lig",
+      "home": "Beyoglu Yeni Carsi Futbol",
+      "away": "Fethiyespor",
+      "time": "13:00",
+      "date": "05.12.2026",
+      "odds": "MS1: 1.65 | X: 3.50 | MS2: 4.35"
+    },
+    {
+      "league": "Futbol > Turkey > 2. Lig",
+      "home": "Adana Demirspor",
+      "away": "Corluspor 1947",
+      "time": "13:00",
+      "date": "05.12.2026",
+      "odds": "MS1: 10.00 | X: 6.40 | MS2: 1.15"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",
@@ -48,7 +48,23 @@
       "away": "Alanyaspor",
       "time": "16:00",
       "date": "05.12.2026",
-      "odds": "MS1: 1.61 | X: 3.85 | MS2: 5.40"
+      "odds": "MS1: 1.58 | X: 4.00 | MS2: 5.40"
+    },
+    {
+      "league": "Futbol > Turkey > 1. Lig",
+      "home": "Manisa Futbol Kulubu",
+      "away": "Bandirmaspor",
+      "time": "16:00",
+      "date": "05.12.2026",
+      "odds": "MS1: 2.38 | X: 3.20 | MS2: 2.60"
+    },
+    {
+      "league": "Futbol > Turkey > 1. Lig",
+      "home": "İstanbulspor",
+      "away": "Ümraniyespor",
+      "time": "19:00",
+      "date": "05.12.2026",
+      "odds": "MS1: 2.30 | X: 3.10 | MS2: 2.75"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",
@@ -56,7 +72,7 @@
       "away": "Fenerbahçe",
       "time": "19:00",
       "date": "05.12.2026",
-      "odds": "MS1: 3.65 | X: 3.80 | MS2: 1.89"
+      "odds": "MS1: 3.90 | X: 3.85 | MS2: 1.82"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",
@@ -80,7 +96,7 @@
       "away": "Eyüpspor",
       "time": "16:00",
       "date": "06.12.2026",
-      "odds": "MS1: 1.50 | X: 4.10 | MS2: 6.10"
+      "odds": "MS1: 1.53 | X: 4.00 | MS2: 6.10"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",
@@ -89,6 +105,14 @@
       "time": "19:00",
       "date": "06.12.2026",
       "odds": "MS1: 1.43 | X: 4.80 | MS2: 6.50"
+    },
+    {
+      "league": "Futbol > Turkey > 1. Lig",
+      "home": "Kasımpaşa",
+      "away": "Göztepe",
+      "time": "20:00",
+      "date": "07.12.2026",
+      "odds": "MS1: 2.45 | X: 3.35 | MS2: 2.80"
     }
   ]
 }

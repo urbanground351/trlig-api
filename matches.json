@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T19:45:47.227331",
+  "last_updated": "2026-12-06T05:23:00.037869",
   "source": "Kambi CDN (Filtresiz Tam Veri)",
   "matches": [
     {
@@ -83,6 +83,22 @@
       "odds": "MS1: 1.87 | X: 3.45 | MS2: 3.45"
     },
     {
+      "league": "Futbol > Turkey > 3. Ligi",
+      "home": "Beykoz Ishakli SF",
+      "away": "Bulvarspor",
+      "time": "15:00",
+      "date": "06.12.2026",
+      "odds": "MS1: 3.40 | X: 3.25 | MS2: 1.83"
+    },
+    {
+      "league": "Futbol > Turkey > 3. Ligi",
+      "home": "Kucukcekmece Sinop Spor",
+      "away": "Silivrispor",
+      "time": "15:00",
+      "date": "06.12.2026",
+      "odds": "MS1: 1.62 | X: 3.40 | MS2: 4.20"
+    },
+    {
       "league": "Futbol > Turkey > 2. Lig",
       "home": "Kirklarelispor",
       "away": "Adana 1954 FK",
@@ -96,7 +112,7 @@
       "away": "Kastamonuspor",
       "time": "15:00",
       "date": "06.12.2026",
-      "odds": "MS1: 1.32 | X: 4.70 | MS2: 6.75"
+      "odds": "MS1: 1.26 | X: 5.00 | MS2: 7.50"
     },
     {
       "league": "Futbol > Turkey > 2. Lig",
@@ -113,6 +129,14 @@
       "time": "15:30",
       "date": "06.12.2026",
       "odds": "MS1: 1.35 | X: 4.50 | MS2: 6.25"
+    },
+    {
+      "league": "Futbol > Turkey > 3. Ligi",
+      "home": "Karşıyaka",
+      "away": "Eskişehirspor",
+      "time": "15:30",
+      "date": "06.12.2026",
+      "odds": "MS1: 2.17 | X: 3.25 | MS2: 2.63"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",

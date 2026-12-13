@@ -1,135 +1,7 @@
 {
-  "last_updated": "2026-12-12T04:57:59.126477",
+  "last_updated": "2026-12-13T03:44:15.694068",
   "source": "Kambi CDN (Filtresiz Tam Veri)",
   "matches": [
-    {
-      "league": "Futbol > Turkey > 2. Lig",
-      "home": "Kastamonuspor",
-      "away": "Güzide Gebzespor",
-      "time": "13:00",
-      "date": "12.12.2026",
-      "odds": "MS1: 12.50 | X: 7.50 | MS2: 1.10"
-    },
-    {
-      "league": "Futbol > Turkey > U19 Ligi",
-      "home": "Alanyaspor U19",
-      "away": "Samsunspor U19",
-      "time": "13:00",
-      "date": "12.12.2026",
-      "odds": "MS1: 2.65 | X: 3.20 | MS2: 2.25"
-    },
-    {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Sivasspor",
-      "away": "Fatih Karagümrük",
-      "time": "13:30",
-      "date": "12.12.2026",
-      "odds": "MS1: 3.35 | X: 3.15 | MS2: 1.98"
-    },
-    {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Erzurumspor",
-      "away": "Kasımpaşa",
-      "time": "13:30",
-      "date": "12.12.2026",
-      "odds": "MS1: 2.55 | X: 3.20 | MS2: 2.75"
-    },
-    {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Keciörengücü",
-      "away": "Mardin Buyuksehir Basak Spor",
-      "time": "13:30",
-      "date": "12.12.2026",
-      "odds": "MS1: 1.78 | X: 3.50 | MS2: 3.65"
-    },
-    {
-      "league": "Futbol > Turkey > 2. Lig",
-      "home": "Hatayspor",
-      "away": "Adana Demirspor",
-      "time": "14:00",
-      "date": "12.12.2026",
-      "odds": "MS1: 2.18 | X: 3.75 | MS2: 2.48"
-    },
-    {
-      "league": "Futbol > Turkey > 3. Ligi",
-      "home": "Yalova Yesilovaspor",
-      "away": "Kucukcekmece Sinop Spor",
-      "time": "15:00",
-      "date": "12.12.2026",
-      "odds": "MS1: 3.50 | X: 3.40 | MS2: 1.76"
-    },
-    {
-      "league": "Futbol > Turkey > 3. Ligi",
-      "home": "Tuzlaspor",
-      "away": "Zonguldak Kömürspor",
-      "time": "15:00",
-      "date": "12.12.2026",
-      "odds": "MS1: 1.86 | X: 3.25 | MS2: 3.30"
-    },
-    {
-      "league": "Futbol > Turkey > 3. Ligi",
-      "home": "Galata SK",
-      "away": "Inkilapspor",
-      "time": "15:00",
-      "date": "12.12.2026",
-      "odds": "MS1: 2.23 | X: 3.00 | MS2: 2.70"
-    },
-    {
-      "league": "Futbol > Turkey > U19 Ligi",
-      "home": "Eyupspor U19",
-      "away": "Galatasaray U19",
-      "time": "15:00",
-      "date": "12.12.2026",
-      "odds": "MS1: 3.95 | X: 3.75 | MS2: 1.65"
-    },
-    {
-      "league": "Futbol > Turkey > 3. Ligi",
-      "home": "Orduspor 1967",
-      "away": "Pazarspor",
-      "time": "15:30",
-      "date": "12.12.2026",
-      "odds": "MS1: 2.45 | X: 2.88 | MS2: 2.50"
-    },
-    {
-      "league": "Futbol > Turkey > 3. Ligi",
-      "home": "Altay Izmir",
-      "away": "Ayvalıkgücü Belediyespor",
-      "time": "15:30",
-      "date": "12.12.2026",
-      "odds": "MS1: 4.10 | X: 3.25 | MS2: 1.66"
-    },
-    {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Alanyaspor",
-      "away": "Samsunspor",
-      "time": "16:00",
-      "date": "12.12.2026",
-      "odds": "MS1: 2.40 | X: 3.35 | MS2: 2.90"
-    },
-    {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Pendikspor",
-      "away": "Muğlaspor",
-      "time": "16:00",
-      "date": "12.12.2026",
-      "odds": "MS1: 1.95 | X: 3.35 | MS2: 3.30"
-    },
-    {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Bodrumspor",
-      "away": "76 Igdir Belediyespor",
-      "time": "19:00",
-      "date": "12.12.2026",
-      "odds": "MS1: 2.25 | X: 3.10 | MS2: 2.85"
-    },
-    {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Eyüpspor",
-      "away": "Galatasaray",
-      "time": "19:00",
-      "date": "12.12.2026",
-      "odds": "MS1: 17.00 | X: 8.00 | MS2: 1.11"
-    },
     {
       "league": "Futbol > Turkey > 2. Lig",
       "home": "Kahramanmaraş İstiklal Spor",
@@ -155,6 +27,30 @@
       "odds": "MS1: 2.38 | X: 3.10 | MS2: 2.55"
     },
     {
+      "league": "Futbol > Turkey > 1. Futbol Ligi (W)",
+      "home": "Galatasaray SK (W)",
+      "away": "Beşiktaş (W)",
+      "time": "13:00",
+      "date": "13.12.2026",
+      "odds": "MS1: 1.49 | X: 4.00 | MS2: 4.75"
+    },
+    {
+      "league": "Futbol > Turkey > 1. Futbol Ligi (W)",
+      "home": "Bakirkoy Kadin FSK (W)",
+      "away": "Kayseri Kadın FK (W)",
+      "time": "13:00",
+      "date": "13.12.2026",
+      "odds": "MS1: 3.60 | X: 3.50 | MS2: 1.77"
+    },
+    {
+      "league": "Futbol > Turkey > 1. Futbol Ligi (W)",
+      "home": "Trabzonspor (W)",
+      "away": "Fenerbahçe (W)",
+      "time": "13:00",
+      "date": "13.12.2026",
+      "odds": "MS1: 2.95 | X: 3.25 | MS2: 2.06"
+    },
+    {
       "league": "Futbol > Turkey > 2. Lig",
       "home": "Inegölspor",
       "away": "Orduspor",
@@ -176,7 +72,7 @@
       "away": "Inegol Kafkas Genclikspor",
       "time": "13:00",
       "date": "13.12.2026",
-      "odds": "MS1: 1.48 | X: 3.85 | MS2: 5.20"
+      "odds": "MS1: 1.46 | X: 3.95 | MS2: 5.30"
     },
     {
       "league": "Futbol > Turkey > 2. Lig",
@@ -192,7 +88,7 @@
       "away": "Aliaga Futbol",
       "time": "13:00",
       "date": "13.12.2026",
-      "odds": "MS1: 1.96 | X: 3.35 | MS2: 3.10"
+      "odds": "MS1: 2.30 | X: 3.30 | MS2: 2.55"
     },
     {
       "league": "Futbol > Turkey > 2. Lig",
@@ -208,7 +104,7 @@
       "away": "Istanbul Başakşehir U19",
       "time": "13:00",
       "date": "13.12.2026",
-      "odds": "MS1: 2.90 | X: 3.30 | MS2: 2.08"
+      "odds": "MS1: 3.10 | X: 3.40 | MS2: 1.94"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",
@@ -235,12 +131,28 @@
       "odds": "MS1: 4.60 | X: 3.45 | MS2: 1.63"
     },
     {
+      "league": "Futbol > Turkey > 3. Ligi",
+      "home": "Bulvarspor",
+      "away": "Golcukspor",
+      "time": "15:00",
+      "date": "13.12.2026",
+      "odds": "MS1: 1.65 | X: 3.60 | MS2: 3.75"
+    },
+    {
+      "league": "Futbol > Turkey > 3. Ligi",
+      "home": "Utaş Uşakspor",
+      "away": "Bucaspor",
+      "time": "15:00",
+      "date": "13.12.2026",
+      "odds": "MS1: 1.72 | X: 3.40 | MS2: 3.70"
+    },
+    {
       "league": "Futbol > Turkey > 2. Lig",
       "home": "Arnavutkoy Belediyesi Genclik VE Spor",
       "away": "Sebat Genclik Spor",
       "time": "15:00",
       "date": "13.12.2026",
-      "odds": "MS1: 8.50 | X: 5.20 | MS2: 1.23"
+      "odds": "MS1: 9.00 | X: 5.75 | MS2: 1.19"
     },
     {
       "league": "Futbol > Turkey > 2. Lig",
@@ -256,7 +168,15 @@
       "away": "Sakaryaspor",
       "time": "15:30",
       "date": "13.12.2026",
-      "odds": "MS1: 2.63 | X: 3.10 | MS2: 2.33"
+      "odds": "MS1: 2.43 | X: 3.10 | MS2: 2.50"
+    },
+    {
+      "league": "Futbol > Turkey > 3. Ligi",
+      "home": "Balikesirspor",
+      "away": "Karşıyaka",
+      "time": "15:30",
+      "date": "13.12.2026",
+      "odds": "MS1: 2.17 | X: 3.30 | MS2: 2.63"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",
@@ -272,7 +192,7 @@
       "away": "Konyaspor",
       "time": "16:00",
       "date": "13.12.2026",
-      "odds": "MS1: 1.95 | X: 3.50 | MS2: 3.75"
+      "odds": "MS1: 1.96 | X: 3.45 | MS2: 3.80"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",
@@ -280,7 +200,7 @@
       "away": "İstanbul Büyükşehir Belediyespor",
       "time": "16:00",
       "date": "13.12.2026",
-      "odds": "MS1: 2.08 | X: 3.75 | MS2: 3.15"
+      "odds": "MS1: 2.18 | X: 3.75 | MS2: 2.95"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",
@@ -312,7 +232,7 @@
       "away": "Beşiktaş",
       "time": "20:00",
       "date": "14.12.2026",
-      "odds": "MS1: 6.40 | X: 4.60 | MS2: 1.45"
+      "odds": "MS1: 6.40 | X: 4.50 | MS2: 1.46"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",
@@ -328,7 +248,31 @@
       "away": "Göztepe",
       "time": "20:00",
       "date": "18.12.2026",
-      "odds": "MS1: 1.88 | X: 3.70 | MS2: 3.85"
+      "odds": "MS1: 2.00 | X: 3.60 | MS2: 3.50"
+    },
+    {
+      "league": "Futbol > Turkey > 1. Lig",
+      "home": "Konyaspor",
+      "away": "Eyüpspor",
+      "time": "13:30",
+      "date": "19.12.2026",
+      "odds": "MS1: 1.37 | X: 4.70 | MS2: 8.00"
+    },
+    {
+      "league": "Futbol > Turkey > 1. Lig",
+      "home": "İstanbul Büyükşehir Belediyespor",
+      "away": "Erzurumspor",
+      "time": "16:00",
+      "date": "19.12.2026",
+      "odds": "MS1: 1.63 | X: 4.00 | MS2: 5.00"
+    },
+    {
+      "league": "Futbol > Turkey > 1. Lig",
+      "home": "Galatasaray",
+      "away": "Alanyaspor",
+      "time": "19:00",
+      "date": "19.12.2026",
+      "odds": "MS1: 1.21 | X: 6.00 | MS2: 11.50"
     }
   ]
 }

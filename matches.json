@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T17:31:40.684345",
+  "last_updated": "2026-12-18T03:38:35.343966",
   "source": "Kambi CDN (Filtresiz Tam Veri)",
   "matches": [
     {
@@ -16,7 +16,7 @@
       "away": "Ümraniyespor",
       "time": "20:00",
       "date": "18.12.2026",
-      "odds": "MS1: 1.30 | X: 4.70 | MS2: 7.50"
+      "odds": "MS1: 1.25 | X: 5.00 | MS2: 8.50"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",
@@ -32,7 +32,7 @@
       "away": "Göztepe",
       "time": "20:00",
       "date": "18.12.2026",
-      "odds": "MS1: 2.08 | X: 3.55 | MS2: 3.30"
+      "odds": "MS1: 2.17 | X: 3.50 | MS2: 3.15"
     },
     {
       "league": "Futbol > Turkey > U19 Ligi",
@@ -64,7 +64,7 @@
       "away": "Orduspor 1967",
       "time": "13:00",
       "date": "19.12.2026",
-      "odds": "MS1: 1.71 | X: 3.35 | MS2: 3.75"
+      "odds": "MS1: 1.58 | X: 3.55 | MS2: 4.25"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",
@@ -160,7 +160,7 @@
       "away": "Alanyaspor",
       "time": "19:00",
       "date": "19.12.2026",
-      "odds": "MS1: 1.17 | X: 6.50 | MS2: 13.00"
+      "odds": "MS1: 1.17 | X: 7.00 | MS2: 15.00"
     },
     {
       "league": "Futbol > Turkey > 2. Lig",
@@ -280,7 +280,7 @@
       "away": "Pendikspor",
       "time": "17:00",
       "date": "21.12.2026",
-      "odds": "MS1: 1.88 | X: 3.35 | MS2: 3.45"
+      "odds": "MS1: 1.91 | X: 3.30 | MS2: 3.45"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",
@@ -288,7 +288,7 @@
       "away": "Sarıyer S.K.",
       "time": "20:00",
       "date": "21.12.2026",
-      "odds": "MS1: 2.10 | X: 3.15 | MS2: 3.05"
+      "odds": "MS1: 1.96 | X: 3.20 | MS2: 3.35"
     },
     {
       "league": "Futbol > Turkey > 1. Lig",
@@ -296,7 +296,7 @@
       "away": "Kocaelispor",
       "time": "20:00",
       "date": "21.12.2026",
-      "odds": "MS1: 1.38 | X: 4.60 | MS2: 7.00"
+      "odds": "MS1: 1.38 | X: 4.50 | MS2: 7.00"
     }
   ]
 }

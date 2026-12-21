@@ -1,38 +1,30 @@
 {
-  "last_updated": "2026-12-21T03:38:09.522783",
+  "last_updated": "2026-12-21T20:41:44.584169",
   "source": "Kambi CDN (Filtresiz Tam Veri)",
   "matches": [
     {
-      "league": "Futbol > Turkey > U19 Ligi",
-      "home": "Trabzonspor U19",
-      "away": "Kocaelispor U19",
-      "time": "15:00",
-      "date": "21.12.2026",
-      "odds": "MS1: 1.27 | X: 5.10 | MS2: 7.00"
+      "league": "Futbol > Turkey > FA Kupası",
+      "home": "Konyaspor",
+      "away": "Ümraniyespor",
+      "time": "14:30",
+      "date": "22.12.2026",
+      "odds": "MS1: 1.41 | X: 4.30 | MS2: 5.40"
     },
     {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Mardin Buyuksehir Basak Spor",
-      "away": "Pendikspor",
-      "time": "17:00",
-      "date": "21.12.2026",
-      "odds": "MS1: 1.91 | X: 3.30 | MS2: 3.45"
+      "league": "Futbol > Turkey > FA Kupası",
+      "home": "Kasımpaşa",
+      "away": "Malatya Yesilyurt Belediyespor",
+      "time": "16:30",
+      "date": "22.12.2026",
+      "odds": "MS1: 1.21 | X: 5.50 | MS2: 8.50"
     },
     {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Manisa Futbol Kulubu",
-      "away": "Sarıyer S.K.",
-      "time": "20:00",
-      "date": "21.12.2026",
-      "odds": "MS1: 1.96 | X: 3.20 | MS2: 3.35"
-    },
-    {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Trabzonspor",
-      "away": "Kocaelispor",
-      "time": "20:00",
-      "date": "21.12.2026",
-      "odds": "MS1: 1.41 | X: 4.70 | MS2: 7.00"
+      "league": "Futbol > Turkey > FA Kupası",
+      "home": "Fenerbahçe",
+      "away": "Erzincanspor",
+      "time": "20:30",
+      "date": "22.12.2026",
+      "odds": "MS1: 1.14 | X: 7.00 | MS2: 10.00"
     }
   ]
 }

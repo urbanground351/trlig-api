@@ -1,23 +1,7 @@
 {
-  "last_updated": "2026-12-20T16:39:41.953054",
+  "last_updated": "2026-12-21T03:38:09.522783",
   "source": "Kambi CDN (Filtresiz Tam Veri)",
   "matches": [
-    {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Beşiktaş",
-      "away": "Çaykur Rizespor",
-      "time": "19:00",
-      "date": "20.12.2026",
-      "odds": "MS1: 1.50 | X: 3.65 | MS2: 6.10"
-    },
-    {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Muğlaspor",
-      "away": "Keciörengücü",
-      "time": "19:02",
-      "date": "20.12.2026",
-      "odds": "MS1: 5.75 | X: 3.55 | MS2: 1.52"
-    },
     {
       "league": "Futbol > Turkey > U19 Ligi",
       "home": "Trabzonspor U19",

@@ -1,46 +1,14 @@
 {
-  "last_updated": "2026-12-24T04:34:59.862236",
+  "last_updated": "2026-12-24T18:11:50.537783",
   "source": "Kambi CDN (Filtresiz Tam Veri)",
   "matches": [
-    {
-      "league": "Futbol > Turkey > FA Kupası",
-      "home": "Gaziantep BŞB",
-      "away": "Balikesirspor",
-      "time": "13:00",
-      "date": "24.12.2026",
-      "odds": "MS1: 1.11 | X: 7.50 | MS2: 12.50"
-    },
-    {
-      "league": "Futbol > Turkey > FA Kupası",
-      "home": "Keciörengücü",
-      "away": "Kocaelispor",
-      "time": "15:00",
-      "date": "24.12.2026",
-      "odds": "MS1: 4.30 | X: 3.25 | MS2: 1.68"
-    },
-    {
-      "league": "Futbol > Turkey > FA Kupası",
-      "home": "Göztepe",
-      "away": "Çorum Belediyespor",
-      "time": "17:00",
-      "date": "24.12.2026",
-      "odds": "MS1: 1.47 | X: 4.10 | MS2: 4.80"
-    },
-    {
-      "league": "Futbol > Turkey > FA Kupası",
-      "home": "Trabzonspor",
-      "away": "Sebat Genclik Spor",
-      "time": "19:00",
-      "date": "24.12.2026",
-      "odds": "MS1: 1.10 | X: 7.50 | MS2: 13.00"
-    },
     {
       "league": "Futbol > Turkey > FA Kupası",
       "home": "Beşiktaş",
       "away": "Eskişehirspor",
       "time": "20:30",
       "date": "24.12.2026",
-      "odds": "MS1: 0.00 | X: 16.00 | MS2: 41.00"
+      "odds": "MS1: 0.00 | X: 19.00 | MS2: 51.00"
     }
   ]
 }

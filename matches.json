@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-25T04:14:43.902727",
+  "last_updated": "2026-12-25T18:13:12.523214",
   "source": "Kambi CDN (Filtresiz Tam Veri)",
   "matches": [
     {
-      "league": "Futbol > Turkey > U19 Ligi",
-      "home": "Istanbulspor U19",
-      "away": "Bandirmaspor U19",
-      "time": "15:00",
-      "date": "25.12.2026",
-      "odds": "MS1: 2.60 | X: 3.70 | MS2: 2.10"
+      "league": "Futbol > Turkey > 1. Lig",
+      "home": "Süper Lig 2026/2027",
+      "away": "Deplasman",
+      "time": "13:00",
+      "date": "23.05.2027",
+      "odds": "Oran Yok"
     }
   ]
 }

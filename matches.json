@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-24T18:11:50.537783",
+  "last_updated": "2026-12-25T04:14:43.902727",
   "source": "Kambi CDN (Filtresiz Tam Veri)",
   "matches": [
     {
-      "league": "Futbol > Turkey > FA Kupası",
-      "home": "Beşiktaş",
-      "away": "Eskişehirspor",
-      "time": "20:30",
-      "date": "24.12.2026",
-      "odds": "MS1: 0.00 | X: 19.00 | MS2: 51.00"
+      "league": "Futbol > Turkey > U19 Ligi",
+      "home": "Istanbulspor U19",
+      "away": "Bandirmaspor U19",
+      "time": "15:00",
+      "date": "25.12.2026",
+      "odds": "MS1: 2.60 | X: 3.70 | MS2: 2.10"
     }
   ]
 }

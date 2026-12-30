@@ -1,14 +1,30 @@
 {
-  "last_updated": "2026-12-29T19:31:19.159156",
+  "last_updated": "2026-12-30T04:37:26.498608",
   "source": "Kambi CDN (Filtresiz Tam Veri)",
   "matches": [
     {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Süper Lig 2026/2027",
-      "away": "Deplasman",
-      "time": "13:00",
-      "date": "23.05.2027",
-      "odds": "Oran Yok"
+      "league": "Futbol > Turkey > U19 Ligi",
+      "home": "Istanbulspor U19",
+      "away": "Erokspor U19",
+      "time": "14:00",
+      "date": "30.12.2026",
+      "odds": "MS1: 2.60 | X: 3.25 | MS2: 2.28"
+    },
+    {
+      "league": "Futbol > Turkey > U19 Ligi",
+      "home": "Beyoğlu Yeni Çarşı Spor U19",
+      "away": "Inegolspor U19",
+      "time": "14:00",
+      "date": "30.12.2026",
+      "odds": "MS1: 2.05 | X: 3.65 | MS2: 2.70"
+    },
+    {
+      "league": "Futbol > Turkey > U19 Ligi",
+      "home": "Sariyer U19",
+      "away": "Bandirmaspor U19",
+      "time": "15:00",
+      "date": "30.12.2026",
+      "odds": "MS1: 2.60 | X: 3.60 | MS2: 2.15"
     }
   ]
 }

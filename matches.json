@@ -1,14 +1,22 @@
 {
-  "last_updated": "2026-12-31T04:43:24.881010",
+  "last_updated": "2026-12-31T19:24:11.704722",
   "source": "Kambi CDN (Filtresiz Tam Veri)",
   "matches": [
     {
-      "league": "Futbol > Turkey > 1. Lig",
-      "home": "Süper Lig 2026/2027",
-      "away": "Deplasman",
-      "time": "13:00",
-      "date": "23.05.2027",
-      "odds": "Oran Yok"
+      "league": "Futbol > Turkey > Süper Kupa",
+      "home": "Galatasaray",
+      "away": "Konyaspor",
+      "time": "20:30",
+      "date": "04.01.2027",
+      "odds": "MS1: 1.40 | X: 4.80 | MS2: 6.50"
+    },
+    {
+      "league": "Futbol > Turkey > Süper Kupa",
+      "home": "Trabzonspor",
+      "away": "Fenerbahçe",
+      "time": "20:30",
+      "date": "05.01.2027",
+      "odds": "MS1: 3.05 | X: 3.50 | MS2: 2.15"
     }
   ]
 }
